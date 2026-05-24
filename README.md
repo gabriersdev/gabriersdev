@@ -3,7 +3,7 @@
 🙋‍♂️ I'm Gabriel Ribeiro  
 👉 22 years old  
 📍 Minas Gerais, Brasil  
-🖥️ Full Stack Developer and Systems Analysis and Development Student  
+🖥️ Full Stack Developer and Systems of Information Student  
 🖥️ Product Owner and Full Stack Developer in [Lotus Media](https://lts.app.br/)
 
 > "Direction is more important than speed"
@@ -31,15 +31,15 @@
 
 ## Stats
 
-![My GitHub Stats](https://github-readme-stats.vercel.app/api?username=gabriersdev&show_icons=true&theme=dark)  
+![My GitHub Stats](https://github-readme-stats.shion.dev/api?username=gabriersdev&show_icons=true&theme=dark)  
 <!-- ![My Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gabriersdev&layout=compact&theme=dark) -->
 ![Count Profile Visits](https://komarev.com/ghpvc/?username=gabriersdev&color=brightgreen&style=for-the-badge&label=Profile+Visits)
 
 ## Working
 
-![Me on Wakatime](https://github-readme-stats.vercel.app/api/wakatime?username=gabriersdev&theme=dark&display_format=time&layout=compact)
+![Me on Wakatime](https://github-readme-stats.shion.dev/api/wakatime?username=gabriersdev&theme=dark&display_format=time&layout=compact)
 
-[![GitHub Streak](https://streak.gabriel.lts.app.br?user=gabriersdev&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+![GitHub Streak](https://streak.gabriel.lts.app.br?user=gabriersdev&date_format=j%20M%5B%20Y%5D&theme=dark)
 
 ## Gist
 
