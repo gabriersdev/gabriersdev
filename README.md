@@ -3,8 +3,8 @@
 🙋‍♂️ I'm Gabriel Ribeiro  
 👉 22 years old  
 📍 Minas Gerais, Brasil  
-🖥️ Full Stack Developer and Systems of Information Student  
-🖥️ Product Owner and Full Stack Developer in [Lotus Media](https://lts.app.br/)
+🖥️ Full Stack Developer
+📚 Systems of Information Student in IFMG
 
 > "Direction is more important than speed"
 
@@ -13,7 +13,6 @@
 ![Node JS](https://raw.githubusercontent.com/gabriersdev/github-profile/9dc8c0947fdc4a109fe63a4c380f5f52e8962ed5/files/figma-badge.svg)
 ![React](https://raw.githubusercontent.com/gabriersdev/github-profile/9dc8c0947fdc4a109fe63a4c380f5f52e8962ed5/files/react-badge.svg)
 ![TypeScript](https://raw.githubusercontent.com/gabriersdev/github-profile/9dc8c0947fdc4a109fe63a4c380f5f52e8962ed5/files/typescript-badge.svg)
-![PHP](https://raw.githubusercontent.com/gabriersdev/github-profile/9dc8c0947fdc4a109fe63a4c380f5f52e8962ed5/files/python-badge.svg)
 ![Tailwind CSS](https://raw.githubusercontent.com/gabriersdev/github-profile/9dc8c0947fdc4a109fe63a4c380f5f52e8962ed5/files/tailwindcss-badge.svg)
 ![Bootstrap](https://raw.githubusercontent.com/gabriersdev/github-profile/9dc8c0947fdc4a109fe63a4c380f5f52e8962ed5/files/bootstrap-badge.svg)
 ![SQL](https://raw.githubusercontent.com/gabriersdev/github-profile/9dc8c0947fdc4a109fe63a4c380f5f52e8962ed5/files/sql-badge.svg)
