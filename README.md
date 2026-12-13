@@ -8,6 +8,8 @@
 
 > "Direction is more important than speed"
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=gabriersdev&theme=0)](https://git-wrapped.com/profiles/gabriersdev)
+
 ![JavaScript](https://raw.githubusercontent.com/gabriersdev/github-profile/9dc8c0947fdc4a109fe63a4c380f5f52e8962ed5/files/javascript-badge.svg)
 ![Python](https://raw.githubusercontent.com/gabriersdev/github-profile/9dc8c0947fdc4a109fe63a4c380f5f52e8962ed5/files/python-badge.svg)
 ![Node JS](https://raw.githubusercontent.com/gabriersdev/github-profile/9dc8c0947fdc4a109fe63a4c380f5f52e8962ed5/files/figma-badge.svg)
